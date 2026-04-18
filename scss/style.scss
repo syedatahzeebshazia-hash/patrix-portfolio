@@ -1,0 +1,19 @@
+
+@import 'custom';
+
+// IMPORT ALL COMPONENTS
+@import 'components/buttons';
+@import 'components/animations';
+@import 'components/mixins';
+@import 'components/typography';
+
+// IMPORT ALL SECTIONS
+@import 'sections/navbar';
+@import 'sections/intro-sections';
+@import 'sections/companies';
+@import 'sections/services';
+@import 'sections/testimonials';
+@import 'sections/faq';
+@import 'sections/portfolio';
+@import 'sections/get-started';
+@import 'sections/footer';
